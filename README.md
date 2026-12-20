@@ -31,7 +31,7 @@ I work well in a team: I led the GreenHarvest project as Team Lead, and I keep l
   </tr>
   <tr>
     <td><a href="#sec-about"><img src="https://api.iconify.design/lucide/code-xml.svg?color=%2358a6ff" width="14" alt="" /></a>&nbsp;<b>Focus</b></td>
-    <td>Front-end: landing pages, websites, React<br/>Back-end: Node.js, Express.js, REST APIs, MySQL, MongoDB<br/>AI: LLM-powered applications built on OpenAI and Anthropic APIs</td>
+    <td>Front-end: landing pages, websites, React<br/>Back-end: Node.js, Express.js, REST APIs, MySQL, MongoDB<br/>AI: LLM-powered applications built on OpenAI and Anthropic APIs and local models with Ollama</td>
   </tr>
   <tr>
     <td><a href="#sec-about"><img src="https://api.iconify.design/lucide/map-pin.svg?color=%2358a6ff" width="14" alt="" /></a>&nbsp;<b>Based in</b></td>
@@ -66,6 +66,7 @@ I work well in a team: I led the GreenHarvest project as Team Lead, and I keep l
 <a href="#sec-stack"><img src="https://api.iconify.design/lucide/sparkles.svg?color=%238b949e" width="14" alt="" /></a>&nbsp;<b>AI &amp; LLM integration</b><br/><br/>
 <a href="#sec-stack"><img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" /></a>
 <a href="#sec-stack"><img src="https://img.shields.io/badge/Anthropic_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic API" /></a>
+<a href="#sec-stack"><img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" /></a>
 <a href="#sec-stack"><img src="https://img.shields.io/badge/Prompt_Engineering-30363d?style=for-the-badge" alt="Prompt engineering" /></a>
 
 <br/>
